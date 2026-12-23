@@ -1,0 +1,956 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Белый Бор – участок 42 га под застройку в сосновом лесу | Демо-сайт</title>
+<meta name="description" content="Земельный участок 42 га под застройку: коттеджный посёлок, загородный клуб или частная резиденция. 38 км от МКАД, ИЖС, все коммуникации. Демо-лендинг.">
+<link rel="preload" as="image" href="assets/hero.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%230b161e'/%3E%3Cpath d='M32 10l11 15h-6l9 12h-9v15h-10V37h-9l9-12h-6z' fill='none' stroke='%23d8c3a0' stroke-width='2.4' stroke-linejoin='round'/%3E%3C/svg%3E">
+<script>document.documentElement.classList.add('js');</script>
+<style>
+  :root{
+    --ink:#12212b;
+    --ink-deep:#0b161e;
+    --ink-2:#182b38;
+    --paper:#f4f2ed;
+    --paper-2:#ece8e0;
+    --white:#fffdf9;
+    --muted:#5f6c73;
+    --line:#d9d4c9;
+    --line-dark:rgba(255,255,255,.16);
+    --accent:#a9854f;
+    --accent-2:#d8c3a0;
+    --sand:#ece2d2;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth;scroll-padding-top:84px}
+  @media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}}
+  body{
+    margin:0;
+    background:var(--paper);
+    color:var(--ink);
+    font-family:'Montserrat', system-ui, -apple-system, 'Segoe UI', sans-serif;
+    font-size:16px;
+    line-height:1.65;
+    font-weight:400;
+    -webkit-font-smoothing:antialiased;
+    overflow-x:hidden;
+  }
+  img{max-width:100%;display:block}
+  a{color:inherit}
+  button,input,select{font:inherit;color:inherit}
+  h1,h2,h3,h4{margin:0;font-weight:300;line-height:1.12;letter-spacing:-.02em}
+  p{margin:0}
+  ul{margin:0;padding:0;list-style:none}
+  .container{width:min(1200px, 100% - 48px);margin:0 auto}
+  @media (max-width:600px){.container{width:min(1200px, 100% - 32px)}}
+  :focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+  .skip{position:absolute;left:-9999px;top:0;background:var(--ink);color:#fff;padding:10px 16px;z-index:200}
+  .skip:focus{left:16px;top:16px}
+
+  /* demo bar */
+  .demo-bar{background:#081117;color:rgba(255,255,255,.72);font-size:12px;letter-spacing:.01em;padding:8px 16px;text-align:center;line-height:1.5}
+  .demo-bar b{display:inline-block;background:var(--accent);color:#fff;font-size:9px;font-weight:600;letter-spacing:.18em;padding:2px 8px;border-radius:2px;margin-right:8px;vertical-align:1px}
+
+  /* header */
+  .site-header{position:sticky;top:0;z-index:60;margin-bottom:-84px;height:84px;color:#fff;transition:background .3s ease, box-shadow .3s ease}
+  .site-header.scrolled{background:rgba(10,20,28,.94);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);box-shadow:0 14px 34px -24px rgba(0,0,0,.7)}
+  .header-in{display:flex;align-items:center;justify-content:space-between;gap:24px;height:84px;position:relative}
+  .brand{display:inline-flex;align-items:center;gap:12px;text-decoration:none;color:#fff;flex:none}
+  .brand svg{width:28px;height:36px;flex:none}
+  .brand-name{font-size:15px;font-weight:600;letter-spacing:.22em;line-height:1;text-transform:uppercase}
+  .brand-sub{display:block;font-size:8px;letter-spacing:.2em;color:rgba(255,255,255,.58);margin-top:6px;font-weight:500;text-transform:uppercase}
+  .nav-list{display:flex;align-items:center;gap:24px}
+  .nav-list a{font-size:12.5px;font-weight:500;letter-spacing:.02em;color:rgba(255,255,255,.76);text-decoration:none;transition:color .2s ease;padding:6px 0;white-space:nowrap}
+  .nav-list a:hover{color:#fff}
+  .header-cta{flex:none}
+  .nav-list .btn{display:none}
+  .burger{display:none;width:44px;height:44px;border:1px solid rgba(255,255,255,.32);border-radius:2px;background:transparent;align-items:center;justify-content:center;cursor:pointer;flex:none;padding:0}
+  .burger span{display:block;width:18px;height:1.5px;background:#fff;position:relative;transition:background .2s ease}
+  .burger span::before,.burger span::after{content:"";position:absolute;left:0;width:18px;height:1.5px;background:#fff;transition:transform .2s ease}
+  .burger span::before{top:-6px}
+  .burger span::after{top:6px}
+  .nav-open .burger span{background:transparent}
+  .nav-open .burger span::before{transform:translateY(6px) rotate(45deg)}
+  .nav-open .burger span::after{transform:translateY(-6px) rotate(-45deg)}
+  @media (max-width:1180px){
+    .burger{display:inline-flex}
+    .site-header .header-cta{display:none}
+    .nav-list{display:none;position:absolute;left:0;right:0;top:calc(100% + 2px);background:rgba(10,20,28,.98);border:1px solid var(--line-dark);padding:14px 20px 22px;flex-direction:column;align-items:stretch;gap:0;box-shadow:0 30px 50px -30px rgba(0,0,0,.8)}
+    .nav-open .nav-list{display:flex}
+    .nav-list li{border-bottom:1px solid rgba(255,255,255,.08)}
+    .nav-list li:last-child{border-bottom:0}
+    .nav-list a{display:block;padding:14px 2px;font-size:14px;color:rgba(255,255,255,.86)}
+    .nav-list a.btn{color:var(--ink);display:inline-flex;justify-content:center;margin-top:16px;width:100%}
+    .nav-list a.btn:hover{background:var(--accent-2);color:var(--ink)}
+  }
+
+  /* buttons */
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;height:54px;padding:0 28px;border:1px solid transparent;border-radius:2px;font-size:11.5px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;text-decoration:none;cursor:pointer;transition:background .25s ease,border-color .25s ease,color .25s ease;white-space:nowrap;line-height:1}
+  .btn svg{width:15px;height:15px;flex:none}
+  .btn-light{background:#f7f4ee;color:var(--ink)}
+  .btn-light:hover{background:var(--accent-2)}
+  .btn-outline-light{border-color:rgba(255,255,255,.48);color:#fff}
+  .btn-outline-light:hover{background:rgba(255,255,255,.12);border-color:#fff}
+  .btn-dark{background:var(--ink);color:#fff}
+  .btn-dark:hover{background:#1e3646}
+  .btn-outline-dark{border-color:rgba(18,33,43,.28);color:var(--ink)}
+  .btn-outline-dark:hover{border-color:var(--ink);background:rgba(18,33,43,.05)}
+  .header-cta.btn{height:46px;padding:0 22px;font-size:10.5px;letter-spacing:.12em}
+
+  /* typography */
+  .eyebrow{display:inline-flex;align-items:center;gap:14px;font-size:10.5px;font-weight:600;letter-spacing:.22em;text-transform:uppercase;color:var(--accent);margin-bottom:22px}
+  .eyebrow::before{content:"";width:30px;height:1px;background:currentColor}
+  .eyebrow.light{color:var(--accent-2)}
+  .h2{font-size:clamp(1.85rem,3.5vw,3rem);line-height:1.12;letter-spacing:-.02em;max-width:18ch}
+  .lead{font-size:clamp(15px,1.3vw,16.5px);line-height:1.7;color:var(--muted);max-width:540px;margin-top:20px}
+  .dark .lead{color:rgba(255,255,255,.66)}
+
+  /* sections */
+  .section{padding:clamp(72px,9vw,128px) 0;position:relative}
+
+  /* hero */
+  .hero{position:relative;min-height:calc(100svh - 38px);display:flex;align-items:stretch;color:#fff;overflow:hidden;background:var(--ink-deep);padding:128px 0 40px;scroll-margin-top:0}
+  .hero-bg{position:absolute;inset:0;background:url('assets/hero.webp') center 58%/cover no-repeat}
+  .hero::after{content:"";position:absolute;inset:0;background:
+    linear-gradient(90deg, rgba(6,14,20,.84) 0%, rgba(6,14,20,.58) 38%, rgba(6,14,20,.2) 70%, rgba(6,14,20,.3) 100%),
+    linear-gradient(180deg, rgba(6,14,20,.5) 0%, rgba(6,14,20,0) 24%, rgba(6,14,20,.6) 100%);}
+  .hero-in{position:relative;z-index:2;width:100%;display:flex;flex-direction:column;justify-content:center}
+  .hero .eyebrow{margin-bottom:20px}
+  .hero h1{font-size:clamp(2.3rem,4.9vw,4.4rem);font-weight:300;line-height:1.06;letter-spacing:-.025em;max-width:15ch;margin-bottom:26px}
+  .hero-sub{font-size:clamp(15px,1.4vw,17.5px);line-height:1.65;color:rgba(255,255,255,.82);max-width:500px;margin-bottom:38px}
+  .hero-actions{display:flex;flex-wrap:wrap;gap:14px}
+  .hero-facts{margin-top:clamp(52px,8vh,92px);padding-top:26px;border-top:1px solid rgba(255,255,255,.2);display:grid;grid-template-columns:repeat(4,1fr);gap:24px}
+  .hero-fact b{display:block;font-size:clamp(1.35rem,2vw,1.75rem);font-weight:300;line-height:1.1;letter-spacing:-.01em}
+  .hero-fact span{display:block;font-size:10px;font-weight:500;letter-spacing:.16em;text-transform:uppercase;color:rgba(255,255,255,.58);margin-top:8px}
+  @media (max-width:760px){
+    .hero{min-height:calc(100svh - 52px);padding:96px 0 24px}
+    .hero-bg{background-position:66% 50%}
+    .hero::after{background:
+      linear-gradient(180deg, rgba(6,14,20,.55) 0%, rgba(6,14,20,.38) 30%, rgba(6,14,20,.78) 70%, rgba(6,14,20,.92) 100%),
+      linear-gradient(90deg, rgba(6,14,20,.55), rgba(6,14,20,.15));}
+    .hero-in{justify-content:flex-end}
+    .hero .eyebrow{margin-bottom:12px;font-size:9.5px;letter-spacing:.18em}
+    .hero h1{font-size:clamp(1.95rem,8.5vw,2.3rem);max-width:12ch;margin-bottom:14px}
+    .hero-sub{font-size:14px;line-height:1.52;margin-bottom:20px}
+    .hero-actions{gap:8px}
+    .hero-actions .btn{flex:1 1 auto;height:46px;padding:0 18px;font-size:10.5px}
+    .hero-facts{grid-template-columns:1fr 1fr;gap:12px 18px;margin-top:20px;padding-top:14px}
+    .hero-fact b{font-size:1.3rem}
+    .hero-fact span{font-size:9px;letter-spacing:.14em;margin-top:5px}
+  }
+
+  /* about */
+  .about{background:var(--white)}
+  .about-grid{display:grid;grid-template-columns:1.04fr .96fr;gap:clamp(40px,6vw,88px);align-items:center}
+  .about-media{position:relative;z-index:0}
+  .about-media::after{content:"";position:absolute;left:18px;right:-18px;top:18px;bottom:-18px;border:1px solid rgba(169,133,79,.55);z-index:0}
+  .about-media img{position:relative;z-index:1;width:100%;height:clamp(340px,44vw,590px);object-fit:cover}
+  .media-tag{position:absolute;left:20px;bottom:20px;z-index:2;background:rgba(11,22,30,.8);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);color:#fff;font-size:10px;font-weight:500;letter-spacing:.18em;text-transform:uppercase;padding:11px 14px}
+  .about-copy .lead{margin-top:20px}
+  .about-points{margin-top:30px;border-top:1px solid var(--line)}
+  .about-points li{display:flex;align-items:flex-start;gap:13px;padding:15px 0;border-bottom:1px solid var(--line);font-size:14.5px;line-height:1.5}
+  .about-points svg{width:18px;height:18px;color:var(--accent);flex:none;margin-top:1px}
+  .about-facts{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:30px}
+  .about-facts b{display:block;font-size:clamp(1.45rem,2.4vw,1.95rem);font-weight:300;line-height:1.1}
+  .about-facts span{display:block;font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin-top:6px;line-height:1.45}
+  @media (max-width:960px){
+    .about-grid{grid-template-columns:1fr;gap:56px}
+    .about-media{max-width:640px}
+    .about-media::after{right:12px;left:12px;top:12px;bottom:-12px}
+  }
+  @media (max-width:600px){
+    .about-media::after{display:none}
+    .about-media img{height:300px}
+    .about-points li{font-size:14px}
+  }
+
+  /* plot (dark) */
+  .plot{background:var(--ink-deep);color:#fff;overflow:hidden}
+  .plot-bg{position:absolute;inset:0;background:linear-gradient(90deg,#0b161e 0%,rgba(11,22,30,.95) 46%,rgba(11,22,30,.74) 100%),url('assets/forest.webp') center/cover no-repeat}
+  .plot .container{position:relative;z-index:1}
+  .plot-grid{display:grid;grid-template-columns:.82fr 1.18fr;gap:clamp(36px,6vw,80px);align-items:start}
+  .plot-cards{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:rgba(255,255,255,.15);border:1px solid rgba(255,255,255,.15)}
+  .plot-card{background:rgba(11,23,32,.82);padding:clamp(22px,2.8vw,34px);min-height:182px;display:flex;flex-direction:column;justify-content:space-between;gap:18px}
+  .plot-card .lbl{font-size:10px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--accent-2)}
+  .plot-card .val{display:block;font-size:clamp(1.45rem,2.5vw,2.15rem);font-weight:300;line-height:1.12;letter-spacing:-.01em}
+  .plot-card .val.small{font-size:clamp(1.05rem,1.65vw,1.4rem);letter-spacing:.01em}
+  .plot-card p{font-size:13px;line-height:1.55;color:rgba(255,255,255,.56);margin-top:8px}
+  .plot-note{margin-top:20px;font-size:12px;color:rgba(255,255,255,.42);line-height:1.55}
+  @media (max-width:960px){
+    .plot-grid{grid-template-columns:1fr;gap:44px}
+  }
+  @media (max-width:520px){
+    .plot-cards{grid-template-columns:1fr}
+    .plot-card{min-height:0}
+  }
+
+  /* utilities */
+  .utilities{background:var(--paper)}
+  .util-head{display:flex;justify-content:space-between;align-items:flex-end;gap:40px;margin-bottom:clamp(34px,4.5vw,54px)}
+  .util-head .lead{margin-top:0;max-width:400px;padding-bottom:4px}
+  .util-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line)}
+  .util{background:var(--white);padding:clamp(24px,2.8vw,34px);display:flex;flex-direction:column;min-height:232px;transition:background .25s ease}
+  .util:hover{background:#fff}
+  .util-top{display:flex;justify-content:space-between;align-items:flex-start;gap:14px}
+  .util-ico{width:34px;height:34px;color:var(--accent);flex:none}
+  .tag{font-size:9px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);border:1px solid var(--line);padding:4px 8px;white-space:nowrap;line-height:1.3}
+  .util h3{font-size:17px;font-weight:500;letter-spacing:0;margin:22px 0 8px}
+  .util p{font-size:14px;line-height:1.62;color:var(--muted);margin:0}
+  .util-foot{margin-top:20px;font-size:12px;color:var(--muted);opacity:.85;line-height:1.55}
+  @media (max-width:980px){
+    .util-head{flex-direction:column;align-items:flex-start;gap:16px}
+    .util-grid{grid-template-columns:1fr 1fr}
+  }
+  @media (max-width:600px){
+    .util-grid{grid-template-columns:1fr}
+    .util{min-height:0}
+  }
+
+  /* location */
+  .location{background:var(--white)}
+  .location-grid{display:grid;grid-template-columns:1.04fr .96fr;gap:clamp(36px,6vw,80px);align-items:center}
+  .map-card{position:relative;border:1px solid var(--line);background:#edf0e8;overflow:hidden}
+  .map-card svg{display:block;width:100%;height:auto}
+  .map-hint{display:none;margin-top:10px;font-size:11px;letter-spacing:.04em;color:var(--muted);text-align:center}
+  .location-grid > *{min-width:0}
+  .dist-list{margin-top:34px;border-top:1px solid var(--line)}
+  .dist{display:grid;grid-template-columns:112px 1fr;gap:18px;align-items:center;padding:17px 0;border-bottom:1px solid var(--line)}
+  .dist .num{font-size:clamp(1.4rem,2.2vw,1.85rem);font-weight:300;letter-spacing:-.01em;line-height:1;white-space:nowrap}
+  .dist .num small{font-size:.5em;font-weight:500;color:var(--accent);margin-left:3px;letter-spacing:.04em}
+  .dist h3{font-size:15px;font-weight:500;letter-spacing:0;margin:0 0 3px}
+  .dist p{font-size:13px;color:var(--muted);margin:0;line-height:1.5}
+  .map-legend{margin-top:16px;font-size:12px;color:var(--muted);line-height:1.55}
+  @media (max-width:960px){
+    .location-grid{grid-template-columns:1fr;gap:44px}
+    .map-card{max-width:660px;margin:0 auto;width:100%}
+  }
+  @media (max-width:640px){
+    .map-card{overflow-x:auto;-webkit-overflow-scrolling:touch;max-width:100%;width:100%}
+    .map-card svg{min-width:600px;width:600px}
+    .map-hint{display:block}
+  }
+  @media (max-width:520px){
+    .dist{grid-template-columns:88px 1fr;gap:14px}
+  }
+
+  /* potential */
+  .potential{background:var(--paper)}
+  .pot-grid{display:grid;grid-template-columns:.92fr 1.08fr;gap:clamp(36px,6vw,84px);align-items:center}
+  .pot-media{position:relative;overflow:hidden}
+  .pot-media img{width:100%;height:clamp(420px,46vw,620px);object-fit:cover}
+  .pot-overlay{position:absolute;left:0;right:0;bottom:0;padding:26px 24px 24px;background:linear-gradient(180deg,rgba(8,16,22,0) 0%,rgba(8,16,22,.94) 100%);color:#fff;display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+  .pot-overlay b{display:block;font-size:clamp(1.25rem,1.9vw,1.7rem);font-weight:300;line-height:1.1}
+  .pot-overlay span{display:block;font-size:9.5px;letter-spacing:.12em;text-transform:uppercase;color:rgba(255,255,255,.64);margin-top:6px;line-height:1.4}
+  .steps{margin-top:32px}
+  .step{display:grid;grid-template-columns:52px 1fr;gap:16px;padding:19px 0;border-top:1px solid var(--line)}
+  .step:last-child{border-bottom:1px solid var(--line)}
+  .step .n{font-size:11.5px;font-weight:600;letter-spacing:.12em;color:var(--accent);padding-top:5px}
+  .step h3{font-size:17px;font-weight:500;letter-spacing:0;margin:0 0 6px}
+  .step p{font-size:14px;line-height:1.62;color:var(--muted);margin:0}
+  .disclaimer{margin-top:20px;font-size:12px;color:var(--muted);line-height:1.55}
+  @media (max-width:960px){
+    .pot-grid{grid-template-columns:1fr;gap:44px}
+    .pot-media img{height:440px}
+  }
+  @media (max-width:520px){
+    .pot-media img{height:360px}
+    .pot-overlay{padding:18px 16px 16px;gap:8px}
+  }
+
+  /* terms */
+  .terms{background:var(--white)}
+  .terms-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line);border:1px solid var(--line);margin-top:clamp(34px,4.5vw,54px)}
+  .term{background:var(--white);padding:clamp(22px,2.6vw,32px);display:flex;flex-direction:column;min-height:240px}
+  .term .n{font-size:10.5px;font-weight:600;letter-spacing:.14em;color:var(--accent)}
+  .term h3{font-size:17px;font-weight:500;letter-spacing:0;line-height:1.3;margin:30px 0 10px}
+  .term p{font-size:13.5px;line-height:1.62;color:var(--muted);margin:0}
+  .cta-band{margin-top:22px;padding:clamp(30px,3.8vw,46px);display:flex;align-items:center;justify-content:space-between;gap:28px;color:#fff;flex-wrap:wrap;background:linear-gradient(90deg,rgba(11,22,30,.96) 0%,rgba(11,22,30,.84) 58%,rgba(11,22,30,.68) 100%),url('assets/road.webp') center/cover no-repeat}
+  .cta-band h3{font-size:clamp(1.4rem,2.4vw,2rem);line-height:1.15;letter-spacing:-.015em;margin:0 0 10px}
+  .cta-band h3 em{font-style:normal;color:var(--accent-2)}
+  .cta-band p{font-size:14px;line-height:1.6;color:rgba(255,255,255,.72);margin:0;max-width:500px}
+  @media (max-width:1040px){.terms-grid{grid-template-columns:1fr 1fr}}
+  @media (max-width:600px){
+    .terms-grid{grid-template-columns:1fr}
+    .term{min-height:0}
+    .cta-band .btn{width:100%}
+  }
+
+  /* docs */
+  .docs{background:var(--paper-2)}
+  .docs-head{display:flex;justify-content:space-between;align-items:flex-end;gap:40px;margin-bottom:clamp(30px,4vw,46px)}
+  .docs-head .lead{margin-top:0;max-width:420px;padding-bottom:4px}
+  .docs-list{border-top:1px solid var(--line)}
+  .doc{display:grid;grid-template-columns:52px 1fr auto;gap:18px;align-items:center;padding:21px 4px;border-bottom:1px solid var(--line);text-decoration:none;color:inherit;transition:background .2s ease,padding .2s ease}
+  .doc:hover{background:rgba(255,253,249,.72);padding-left:14px;padding-right:14px}
+  .doc .n{font-size:11px;font-weight:600;letter-spacing:.12em;color:var(--accent)}
+  .doc h3{font-size:16.5px;font-weight:500;letter-spacing:0;margin:0 0 4px;line-height:1.3}
+  .doc p{font-size:13.5px;color:var(--muted);margin:0;line-height:1.5}
+  .doc-r{display:flex;align-items:center;gap:16px;white-space:nowrap;font-size:10px;font-weight:600;letter-spacing:.14em;text-transform:uppercase}
+  .doc-r .pdf{color:var(--muted);border:1px solid var(--line);padding:5px 8px;font-size:8.5px;letter-spacing:.12em;background:rgba(255,253,249,.5)}
+  .doc-r svg{width:16px;height:16px;color:var(--accent);transition:transform .2s ease}
+  .doc:hover .doc-r svg{transform:translateX(4px)}
+  .docs-foot{margin-top:20px;font-size:12px;color:var(--muted);line-height:1.55}
+  @media (max-width:900px){
+    .docs-head{flex-direction:column;align-items:flex-start;gap:16px}
+  }
+  @media (max-width:640px){
+    .doc{grid-template-columns:36px 1fr;gap:12px;padding:18px 0}
+    .doc-r{grid-column:2;justify-content:flex-start}
+    .doc-r .pdf{display:none}
+  }
+
+  /* contact */
+  .contact{background:var(--ink-deep);color:#fff;overflow:hidden}
+  .contact::before{content:"";position:absolute;inset:0;background:radial-gradient(720px 440px at 86% 12%, rgba(169,133,79,.2), transparent 70%);pointer-events:none}
+  .contact .container{position:relative;z-index:1}
+  .contact-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(36px,6vw,84px);align-items:start}
+  .contact-list{margin-top:36px;border-top:1px solid var(--line-dark)}
+  .contact-item{padding:17px 0;border-bottom:1px solid var(--line-dark)}
+  .contact-item span{display:block;font-size:9.5px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:rgba(255,255,255,.42);margin-bottom:6px}
+  .contact-item a,.contact-item strong{font-size:18px;font-weight:400;color:#fff;text-decoration:none;letter-spacing:.01em}
+  .contact-item a:hover{color:var(--accent-2)}
+  .contact-item small{display:block;font-size:12px;color:rgba(255,255,255,.42);margin-top:5px;line-height:1.5}
+  .form-card{background:var(--white);color:var(--ink);padding:clamp(26px,3.2vw,42px)}
+  .form-card h3{font-size:clamp(1.3rem,2vw,1.65rem);font-weight:400;letter-spacing:-.01em;line-height:1.2}
+  .form-sub{font-size:13.5px;color:var(--muted);margin:10px 0 26px;line-height:1.55}
+  .form-row{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+  .field{display:flex;flex-direction:column;gap:7px;margin-bottom:16px}
+  .field label{font-size:10px;font-weight:600;letter-spacing:.13em;text-transform:uppercase;color:var(--muted)}
+  .field input,.field select{width:100%;height:50px;padding:0 14px;border:1px solid var(--line);border-radius:2px;background:#faf8f4;font-size:15px;transition:border-color .2s ease,background .2s ease;appearance:none;-webkit-appearance:none}
+  .field select{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%235f6c73' stroke-width='1.5'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 14px center;padding-right:36px}
+  .field input:focus,.field select:focus{outline:none;border-color:var(--ink);background:#fff}
+  .field input::placeholder{color:#a5adb0}
+  .check{display:flex;gap:11px;align-items:flex-start;font-size:11.5px;color:var(--muted);line-height:1.55;margin:2px 0 22px;cursor:pointer}
+  .check input{margin:2px 0 0;width:16px;height:16px;accent-color:var(--ink);flex:none}
+  .form-card .btn{width:100%}
+  .form-demo-note{margin-top:13px;font-size:11px;color:var(--muted);text-align:center;line-height:1.5}
+  .form-success{display:none}
+  .form-card.sent form{display:none}
+  .form-card.sent .form-success{display:block}
+  .ok-ico{width:52px;height:52px;border-radius:50%;background:var(--sand);color:var(--accent);display:flex;align-items:center;justify-content:center;margin-bottom:18px}
+  .ok-ico svg{width:22px;height:22px}
+  .form-success h4{font-size:1.45rem;font-weight:400;margin:0 0 10px}
+  .form-success p{font-size:14px;color:var(--muted);line-height:1.65;margin:0 0 22px}
+  @media (max-width:960px){
+    .contact-grid{grid-template-columns:1fr;gap:44px}
+  }
+  @media (max-width:560px){
+    .form-row{grid-template-columns:1fr;gap:0}
+    .contact-item a,.contact-item strong{font-size:16.5px}
+  }
+
+  /* footer */
+  .site-footer{background:#081117;color:rgba(255,255,255,.5);padding:38px 0 30px;font-size:11.5px}
+  .footer-top{display:flex;justify-content:space-between;gap:24px;align-items:center;padding-bottom:24px;border-bottom:1px solid var(--line-dark);flex-wrap:wrap}
+  .footer-top .brand-name{font-size:13px}
+  .footer-top .brand svg{width:24px;height:30px}
+  .footer-nav{display:flex;gap:22px;flex-wrap:wrap;font-size:11.5px}
+  .footer-nav a{color:rgba(255,255,255,.66);text-decoration:none}
+  .footer-nav a:hover{color:#fff}
+  .footer-bottom{display:flex;justify-content:space-between;gap:16px;padding-top:20px;flex-wrap:wrap;line-height:1.65}
+  .footer-bottom a{color:rgba(255,255,255,.7);text-decoration:none;white-space:nowrap}
+  .footer-bottom a:hover{color:#fff}
+
+  /* reveal */
+  .js .reveal{opacity:0;transform:translateY(22px);transition:opacity .75s ease,transform .75s ease}
+  .js .reveal.in{opacity:1;transform:none}
+  .js .reveal.d1{transition-delay:.08s}
+  .js .reveal.d2{transition-delay:.16s}
+  .js .reveal.d3{transition-delay:.24s}
+  @media (prefers-reduced-motion: reduce){
+    .js .reveal{opacity:1;transform:none;transition:none}
+    .btn,.util,.doc,.doc-r svg{transition:none}
+  }
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Перейти к содержанию</a>
+
+<div class="demo-bar"><b>ДЕМО</b>Демо-сайт · объект, цифры и документы вымышленные</div>
+
+<header class="site-header" id="header">
+  <div class="container header-in">
+    <a class="brand" href="#top" aria-label="Белый Бор – на главную">
+      <svg viewBox="0 0 28 36" fill="none" aria-hidden="true"><path d="M14 2.5 L23 14 H18.5 L25 23.5 H16.5 V33.5 H11.5 V23.5 H3 L9.5 14 H5 Z" stroke="#d8c3a0" stroke-width="1.5" stroke-linejoin="round"/></svg>
+      <span><span class="brand-name">Белый Бор</span><span class="brand-sub">Земельный участок · 42 га</span></span>
+    </a>
+    <nav aria-label="Основная навигация">
+      <ul class="nav-list" id="navList">
+        <li><a href="#about">Локация</a></li>
+        <li><a href="#plot">Участок</a></li>
+        <li><a href="#utilities">Коммуникации</a></li>
+        <li><a href="#location">Доступность</a></li>
+        <li><a href="#potential">Освоение</a></li>
+        <li><a href="#terms">Условия</a></li>
+        <li><a href="#docs">Документы</a></li>
+        <li><a href="#contact">Контакты</a></li>
+        <li><a class="btn btn-light" href="#contact">Запросить презентацию</a></li>
+      </ul>
+    </nav>
+    <a class="btn btn-light header-cta" href="#contact">Запросить презентацию</a>
+    <button class="burger" id="burger" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="navList"><span></span></button>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- 1. Первый экран -->
+  <section class="hero" id="top" aria-labelledby="heroTitle">
+    <div class="hero-bg" role="img" aria-label="Вид с коптера: дорога через сосновый лес"></div>
+    <div class="container hero-in">
+      <span class="eyebrow light">Подмосковье · 38 км от МКАД</span>
+      <h1 id="heroTitle">42 гектара под застройку в сосновом лесу</h1>
+      <p class="hero-sub">Готовый участок для коттеджного посёлка, загородного клуба или частной резиденции. Лес, река и асфальт до границы.</p>
+      <div class="hero-actions">
+        <a class="btn btn-light" href="#contact">Запросить презентацию <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 8h11M9 3.5 13.5 8 9 12.5" stroke="currentColor" stroke-width="1.5"/></svg></a>
+        <a class="btn btn-outline-light" href="#about">Смотреть участок</a>
+      </div>
+      <div class="hero-facts">
+        <div class="hero-fact"><b>42 га</b><span>Площадь участка</span></div>
+        <div class="hero-fact"><b>38 км</b><span>До МКАД</span></div>
+        <div class="hero-fact"><b>ИЖС</b><span>Категория и ВРИ</span></div>
+        <div class="hero-fact"><b>0</b><span>Обременений</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2. О локации -->
+  <section class="section about" id="about" aria-labelledby="aboutTitle">
+    <div class="container about-grid">
+      <div class="about-media reveal">
+        <img src="assets/location.webp" alt="Участок с высоты: лес, поляна и подъездная дорога" width="1500" height="1000" loading="lazy">
+        <span class="media-tag">Участок · вид с воздуха</span>
+      </div>
+      <div class="about-copy reveal d1">
+        <span class="eyebrow">О локации</span>
+        <h2 class="h2" id="aboutTitle">Место, где хочется строить</h2>
+        <p class="lead">Участок лежит в экологически чистом районе Подмосковья, в окружении сосновых и смешанных лесов. Рядом река, асфальт подходит прямо к границе – при этом до Москвы меньше часа на автомобиле.</p>
+        <ul class="about-points">
+          <li><svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M4 10.5l4 4 8-9" stroke="currentColor" stroke-width="1.6"/></svg><span>Сосновый лес по периметру и собственный выход к воде</span></li>
+          <li><svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M4 10.5l4 4 8-9" stroke="currentColor" stroke-width="1.6"/></svg><span>Ровный рельеф без перепадов – удобно для квартальной застройки</span></li>
+          <li><svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M4 10.5l4 4 8-9" stroke="currentColor" stroke-width="1.6"/></svg><span>Рядом посёлок с школой, детским садом и магазинами</span></li>
+        </ul>
+        <div class="about-facts">
+          <div><b>42 га</b><span>Территория участка</span></div>
+          <div><b>900 м</b><span>До реки</span></div>
+          <div><b>12 мин</b><span>До ж/д станции</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. Участок в цифрах -->
+  <section class="section plot dark" id="plot" aria-labelledby="plotTitle">
+    <div class="plot-bg" aria-hidden="true"></div>
+    <div class="container plot-grid">
+      <div class="reveal">
+        <span class="eyebrow light">Участок в цифрах</span>
+        <h2 class="h2" id="plotTitle">Паспорт участка – без мелкого шрифта</h2>
+        <p class="lead">Границы установлены, межевание проведено, обременений нет. Полные выписки и координаты – в пакете документов.</p>
+      </div>
+      <div class="reveal d1">
+        <div class="plot-cards">
+          <div class="plot-card">
+            <span class="lbl">Площадь</span>
+            <div><span class="val">42 га</span><p>420 000 м², ровный рельеф</p></div>
+          </div>
+          <div class="plot-card">
+            <span class="lbl">Категория и ВРИ</span>
+            <div><span class="val small">ИЖС</span><p>Земли населённых пунктов</p></div>
+          </div>
+          <div class="plot-card">
+            <span class="lbl">Кадастровый номер</span>
+            <div><span class="val small">50:20:0000000:0000</span><p>Номер условный – демо</p></div>
+          </div>
+          <div class="plot-card">
+            <span class="lbl">Правовой статус</span>
+            <div><span class="val">Собственность</span><p>Обременений и арестов нет</p></div>
+          </div>
+        </div>
+        <p class="plot-note">В рабочей версии сюда подставляются реальные данные из выписки ЕГРН заказчика.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. Коммуникации -->
+  <section class="section utilities" id="utilities" aria-labelledby="utilTitle">
+    <div class="container">
+      <div class="util-head reveal">
+        <div>
+          <span class="eyebrow">Коммуникации</span>
+          <h2 class="h2" id="utilTitle">Всё для стройки – уже рядом</h2>
+        </div>
+        <p class="lead">Электричество и газ подходят к границе, дорога – асфальт. Остальные сети подключаются по техническим условиям.</p>
+      </div>
+      <div class="util-grid reveal d1">
+        <article class="util">
+          <div class="util-top">
+            <svg class="util-ico" viewBox="0 0 34 34" fill="none" aria-hidden="true"><path d="M19 3 8 19h7l-2 12 12-17h-7l1-11Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>
+            <span class="tag">В 900 м</span>
+          </div>
+          <h3>Электричество</h3>
+          <p>Подстанция 10 кВ в 900 метрах. Подключение до 150 кВт на участок по техническим условиям.</p>
+        </article>
+        <article class="util">
+          <div class="util-top">
+            <svg class="util-ico" viewBox="0 0 34 34" fill="none" aria-hidden="true"><path d="M18 3.5c1 5 8 8.5 8 15.5a9 9 0 0 1-18 0c0-4 2.2-6.8 4.6-8.8-.2 3 .8 4.6 2.2 5 1.2-4.2.4-7.6 3.2-11.7Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><path d="M17 27c-2.8 0-4.6-2-4.6-4.6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+            <span class="tag">По границе</span>
+          </div>
+          <h3>Газ</h3>
+          <p>Газопровод проходит по границе участка. Газификация – по техническим условиям и плану застройки.</p>
+        </article>
+        <article class="util">
+          <div class="util-top">
+            <svg class="util-ico" viewBox="0 0 34 34" fill="none" aria-hidden="true"><path d="M17 4c5 7 9 11.5 9 16.5a9 9 0 1 1-18 0C8 15.5 12 11 17 4Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>
+            <span class="tag">Проект</span>
+          </div>
+          <h3>Вода</h3>
+          <p>Собственная скважина 45–60 метров или подключение к поселковой сети водоснабжения.</p>
+        </article>
+        <article class="util">
+          <div class="util-top">
+            <svg class="util-ico" viewBox="0 0 34 34" fill="none" aria-hidden="true"><path d="M13 5 7 29M21 5l6 24M10 12h16M8 22h16" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+            <span class="tag">Асфальт</span>
+          </div>
+          <h3>Дороги</h3>
+          <p>Асфальтированная дорога до границы участка. Внутренние проезды и освещение – по плану застройки.</p>
+        </article>
+        <article class="util">
+          <div class="util-top">
+            <svg class="util-ico" viewBox="0 0 34 34" fill="none" aria-hidden="true"><path d="M8 26a4 4 0 0 1 0-8 7 7 0 0 1 13.5-2.5A5.5 5.5 0 0 1 26 26H8Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><path d="M17 26v-7m0 0-3 3m3-3 3 3" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <span class="tag">Оптика</span>
+          </div>
+          <h3>Связь и интернет</h3>
+          <p>Оптика до границы участка и устойчивый LTE. Скорость подключения – от 100 Мбит/с.</p>
+        </article>
+        <article class="util">
+          <div class="util-top">
+            <svg class="util-ico" viewBox="0 0 34 34" fill="none" aria-hidden="true"><path d="M4 12c4-3 7-3 11 0s7 3 11 0M4 19c4-3 7-3 11 0s7 3 11 0M4 26c4-3 7-3 11 0s7 3 11 0" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+            <span class="tag">Проект</span>
+          </div>
+          <h3>Водоотведение</h3>
+          <p>Локальные очистные сооружения для посёлка или септик для частного дома – по проекту.</p>
+        </article>
+      </div>
+      <p class="util-foot reveal">Точные технические условия подтверждаются запросом в ресурсоснабжающие организации. Сроки подключения зависят от выбранного формата застройки.</p>
+    </div>
+  </section>
+
+  <!-- 5. Транспортная доступность -->
+  <section class="section location" id="location" aria-labelledby="locTitle">
+    <div class="container location-grid">
+      <div class="reveal">
+      <div class="map-card" role="img" aria-label="Условная схема расположения участка: трасса, река, железнодорожная станция и посёлок рядом" id="mapCard">
+        <svg viewBox="0 0 680 540" xmlns="http://www.w3.org/2000/svg" font-family="Montserrat, system-ui, sans-serif">
+          <rect width="680" height="540" fill="#edf0e8"/>
+          <!-- forests -->
+          <path d="M0 60 C70 20 170 34 232 74 C282 108 262 162 204 172 C146 182 104 216 48 190 C16 176 0 192 0 192 Z" fill="#d6e1ce"/>
+          <path d="M446 0 L680 0 L680 118 C620 128 556 106 512 76 C482 56 462 30 446 0 Z" fill="#d9e3d2"/>
+          <path d="M470 356 C536 320 620 326 680 360 L680 540 L468 540 C438 482 436 400 470 356 Z" fill="#d6e1ce"/>
+          <path d="M0 420 C70 384 162 396 212 444 C252 482 244 540 244 540 L0 540 Z" fill="#dce5d5"/>
+          <!-- forest dots -->
+          <g fill="#bfd1b5" opacity=".85">
+            <circle cx="62" cy="96" r="13"/><circle cx="94" cy="128" r="16"/><circle cx="140" cy="100" r="12"/><circle cx="178" cy="132" r="15"/><circle cx="54" cy="152" r="11"/><circle cx="116" cy="160" r="10"/>
+            <circle cx="586" cy="70" r="14"/><circle cx="628" cy="86" r="17"/><circle cx="544" cy="52" r="11"/><circle cx="608" cy="44" r="10"/>
+            <circle cx="548" cy="438" r="16"/><circle cx="604" cy="466" r="19"/><circle cx="636" cy="418" r="12"/><circle cx="522" cy="492" r="14"/><circle cx="596" cy="512" r="13"/>
+            <circle cx="58" cy="486" r="15"/><circle cx="112" cy="504" r="17"/><circle cx="166" cy="488" r="12"/><circle cx="36" cy="450" r="11"/>
+          </g>
+          <!-- river -->
+          <path d="M-15 392 C90 362 168 404 268 388 C368 372 448 414 558 394 C618 384 656 362 700 372" fill="none" stroke="#b7d3db" stroke-width="22" stroke-linecap="round" opacity=".9"/>
+          <path d="M-15 392 C90 362 168 404 268 388 C368 372 448 414 558 394 C618 384 656 362 700 372" fill="none" stroke="#d3e7ec" stroke-width="6" stroke-linecap="round" stroke-dasharray="2 22"/>
+          <text x="92" y="404" font-size="11" font-style="italic" fill="#5f7f8c" letter-spacing="1">река</text>
+          <!-- railway -->
+          <path d="M556 -10 C584 112 624 224 622 334 C620 414 602 484 586 552" fill="none" stroke="#9da9aa" stroke-width="2.5" stroke-dasharray="10 7"/>
+          <!-- highway casing -->
+          <path d="M-10 468 C120 444 244 374 342 302 C432 236 544 150 695 68" fill="none" stroke="#fffdf9" stroke-width="17"/>
+          <path d="M-10 468 C120 444 244 374 342 302 C432 236 544 150 695 68" fill="none" stroke="#d7c8ae" stroke-width="7"/>
+          <path d="M-10 468 C120 444 244 374 342 302 C432 236 544 150 695 68" fill="none" stroke="#fffdf9" stroke-width="1.2" stroke-dasharray="14 18"/>
+          <!-- access road -->
+          <path d="M398 264 L424 246" stroke="#fffdf9" stroke-width="11" stroke-linecap="round"/>
+          <path d="M398 264 L424 246" stroke="#d7c8ae" stroke-width="4.5" stroke-linecap="round"/>
+          <!-- plot -->
+          <polygon points="280,200 372,176 414,232 380,300 292,292 258,244" fill="rgba(169,133,79,.34)" stroke="#8f6f3d" stroke-width="2.5" stroke-linejoin="round"/>
+          <polygon points="288,208 364,188 398,234 370,288 300,282 274,244" fill="none" stroke="#8f6f3d" stroke-width="1" stroke-dasharray="5 5" opacity=".7"/>
+          <circle cx="330" cy="240" r="4" fill="#12212b"/>
+          <rect x="252" y="120" width="172" height="34" fill="#12212b"/>
+          <text x="338" y="141" text-anchor="middle" font-size="11" font-weight="600" fill="#fff" letter-spacing="1.8">УЧАСТОК · 42 ГА</text>
+          <line x1="338" y1="154" x2="338" y2="176" stroke="#12212b" stroke-width="1.5"/>
+          <!-- markers -->
+          <g>
+            <circle cx="606" cy="106" r="7" fill="#fffdf9" stroke="#12212b" stroke-width="2"/><circle cx="606" cy="106" r="2.5" fill="#12212b"/>
+            <rect x="536" y="60" width="74" height="26" fill="rgba(255,253,249,.92)"/>
+            <text x="573" y="77" text-anchor="middle" font-size="11" font-weight="600" fill="#12212b" letter-spacing="1">МКАД</text>
+          </g>
+          <g>
+            <circle cx="622" cy="236" r="7" fill="#fffdf9" stroke="#12212b" stroke-width="2"/><circle cx="622" cy="236" r="2.5" fill="#12212b"/>
+            <rect x="484" y="222" width="120" height="26" fill="rgba(255,253,249,.92)"/>
+            <text x="544" y="239" text-anchor="middle" font-size="10.5" font-weight="600" fill="#12212b" letter-spacing="1">Ж/Д СТАНЦИЯ</text>
+          </g>
+          <g>
+            <circle cx="472" cy="352" r="7" fill="#fffdf9" stroke="#12212b" stroke-width="2"/><circle cx="472" cy="352" r="2.5" fill="#12212b"/>
+            <rect x="486" y="338" width="88" height="26" fill="rgba(255,253,249,.92)"/>
+            <text x="530" y="355" text-anchor="middle" font-size="11" font-weight="600" fill="#12212b" letter-spacing="1">ПОСЁЛОК</text>
+          </g>
+          <g>
+            <circle cx="72" cy="454" r="7" fill="#fffdf9" stroke="#12212b" stroke-width="2"/><circle cx="72" cy="454" r="2.5" fill="#12212b"/>
+            <rect x="86" y="440" width="94" height="26" fill="rgba(255,253,249,.92)"/>
+            <text x="133" y="457" text-anchor="middle" font-size="11" font-weight="600" fill="#12212b" letter-spacing="1">АЭРОПОРТ</text>
+          </g>
+          <!-- compass -->
+          <g transform="translate(46,48)">
+            <circle r="20" fill="rgba(255,253,249,.85)" stroke="#c9c2b4" stroke-width="1"/>
+            <path d="M0 -12 L5 4 L0 1 L-5 4 Z" fill="#12212b"/>
+            <text x="0" y="-24" text-anchor="middle" font-size="9" font-weight="600" fill="#12212b" letter-spacing="1">N</text>
+          </g>
+          <!-- scale -->
+          <g transform="translate(566,508)">
+            <line x1="0" y1="0" x2="76" y2="0" stroke="#12212b" stroke-width="2"/>
+            <line x1="0" y1="-4" x2="0" y2="4" stroke="#12212b" stroke-width="2"/>
+            <line x1="38" y1="-3" x2="38" y2="3" stroke="#12212b" stroke-width="1.5"/>
+            <line x1="76" y1="-4" x2="76" y2="4" stroke="#12212b" stroke-width="2"/>
+            <text x="76" y="-8" text-anchor="end" font-size="9.5" font-weight="500" fill="#12212b" letter-spacing=".6">2 км</text>
+          </g>
+        </svg>
+      </div>
+      <p class="map-hint">Схему можно листать вбок →</p>
+      </div>
+      <div class="reveal d1">
+        <span class="eyebrow">Транспортная доступность</span>
+        <h2 class="h2" id="locTitle">До города – меньше часа, до леса – два шага</h2>
+        <p class="lead">Участок удобно расположен для жителей Москвы и Подмосковья: близко трасса, железнодорожная станция и аэропорт.</p>
+        <div class="dist-list">
+          <div class="dist">
+            <div class="num">38<small>км</small></div>
+            <div><h3>До МКАД</h3><p>35–40 минут на автомобиле по широкой трассе</p></div>
+          </div>
+          <div class="dist">
+            <div class="num">12<small>км</small></div>
+            <div><h3>До ж/д станции</h3><p>15 минут на авто, далее – электричка до центра Москвы</p></div>
+          </div>
+          <div class="dist">
+            <div class="num">45<small>км</small></div>
+            <div><h3>До аэропорта</h3><p>Около 40 минут по свободной трассе</p></div>
+          </div>
+          <div class="dist">
+            <div class="num">3<small>км</small></div>
+            <div><h3>До посёлка</h3><p>Школа, детский сад, магазины и медицинский пункт</p></div>
+          </div>
+        </div>
+        <p class="map-legend">Схема условная: точный маршрут и точки на карте покажем в презентации участка.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. Перевод из СНТ и потенциал освоения -->
+  <section class="section potential" id="potential" aria-labelledby="potTitle">
+    <div class="container pot-grid">
+      <div class="pot-media reveal">
+        <img src="assets/potential.webp" alt="Осенний лес и дорога с высоты – вид на территорию участка" width="1280" height="960" loading="lazy">
+        <div class="pot-overlay">
+          <div><b>до 140</b><span>участков 12–15 соток</span></div>
+          <div><b>7 га</b><span>под парк и инфраструктуру</span></div>
+          <div><b>2</b><span>выезда на трассу</span></div>
+        </div>
+      </div>
+      <div class="reveal d1">
+        <span class="eyebrow">Перевод из СНТ и потенциал освоения</span>
+        <h2 class="h2" id="potTitle">От садового товарищества – к полноценному посёлку</h2>
+        <p class="lead">Участок расположен в границах бывшего СНТ. Это даёт гибкость: часть территории можно перевести под ИЖС и малоэтажную застройку, а часть сохранить как рекреационную зону.</p>
+        <div class="steps">
+          <div class="step">
+            <span class="n">01</span>
+            <div><h3>Перевод из СНТ</h3><p>Готовим дорожную карту, проект межевания и документы для изменения вида разрешённого использования. Сроки зависят от администрации.</p></div>
+          </div>
+          <div class="step">
+            <span class="n">02</span>
+            <div><h3>Планировка территории</h3><p>До 140 домов на участках 12–15 соток, две въездные группы, улицы, общественная зона и парк.</p></div>
+          </div>
+          <div class="step">
+            <span class="n">03</span>
+            <div><h3>Сети и стройка</h3><p>Электричество, газ, вода, дороги и освещение – поэтапно, синхронно с продажами участков.</p></div>
+          </div>
+        </div>
+        <p class="disclaimer">Потенциал ориентировочный. Точные параметры зависят от градостроительного плана и технических условий.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7. Условия сделки -->
+  <section class="section terms" id="terms" aria-labelledby="termsTitle">
+    <div class="container">
+      <div class="reveal">
+        <span class="eyebrow">Условия сделки</span>
+        <h2 class="h2" id="termsTitle">Прозрачные условия – от первого звонка до регистрации</h2>
+      </div>
+      <div class="terms-grid reveal d1">
+        <article class="term">
+          <span class="n">01</span>
+          <h3>Прямая продажа</h3>
+          <p>Собственник – одно юридическое лицо. Без цепочки посредников и переуступок.</p>
+        </article>
+        <article class="term">
+          <span class="n">02</span>
+          <h3>Безопасная сделка</h3>
+          <p>Договор купли-продажи, аккредитив или банковская ячейка. Сопровождение юриста.</p>
+        </article>
+        <article class="term">
+          <span class="n">03</span>
+          <h3>Поэтапная оплата</h3>
+          <p>Возможна оплата траншами: аванс, оформление, регистрация перехода права.</p>
+        </article>
+        <article class="term">
+          <span class="n">04</span>
+          <h3>Выход на сделку за 14 дней</h3>
+          <p>Полный пакет документов готов. После согласования условий – регистрация в Росреестре.</p>
+        </article>
+      </div>
+      <div class="cta-band reveal d2">
+        <div>
+          <h3>Стоимость – <em>по запросу</em></h3>
+          <p>Подготовим предложение под ваш формат: коттеджный посёлок, загородный клуб или частная резиденция.</p>
+        </div>
+        <a class="btn btn-light" href="#contact">Обсудить условия <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 8h11M9 3.5 13.5 8 9 12.5" stroke="currentColor" stroke-width="1.5"/></svg></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 8. Документы -->
+  <section class="section docs" id="docs" aria-labelledby="docsTitle">
+    <div class="container">
+      <div class="docs-head reveal">
+        <div>
+          <span class="eyebrow">Документы</span>
+          <h2 class="h2" id="docsTitle">Пакет документов готов к сделке</h2>
+        </div>
+        <p class="lead">Основные документы можно изучить до переговоров. Полный пакет отправим на почту или в Telegram – в демо-версии документы условные.</p>
+      </div>
+      <div class="docs-list reveal d1">
+        <a class="doc" href="#contact">
+          <span class="n">01</span>
+          <div><h3>Выписка ЕГРН</h3><p>Право собственности, площадь и отсутствие обременений</p></div>
+          <span class="doc-r"><span class="pdf">PDF · демо</span>Запросить <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 8h11M9 3.5 13.5 8 9 12.5" stroke="currentColor" stroke-width="1.5"/></svg></span>
+        </a>
+        <a class="doc" href="#contact">
+          <span class="n">02</span>
+          <div><h3>Межевой план</h3><p>Границы участка и координаты поворотных точек</p></div>
+          <span class="doc-r"><span class="pdf">PDF · демо</span>Запросить <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 8h11M9 3.5 13.5 8 9 12.5" stroke="currentColor" stroke-width="1.5"/></svg></span>
+        </a>
+        <a class="doc" href="#contact">
+          <span class="n">03</span>
+          <div><h3>Градостроительный план (ГПЗУ)</h3><p>Что и как можно построить на территории участка</p></div>
+          <span class="doc-r"><span class="pdf">PDF · демо</span>Запросить <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 8h11M9 3.5 13.5 8 9 12.5" stroke="currentColor" stroke-width="1.5"/></svg></span>
+        </a>
+        <a class="doc" href="#contact">
+          <span class="n">04</span>
+          <div><h3>Технические условия</h3><p>Электричество, газ и вода: точки подключения и мощности</p></div>
+          <span class="doc-r"><span class="pdf">PDF · демо</span>Запросить <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 8h11M9 3.5 13.5 8 9 12.5" stroke="currentColor" stroke-width="1.5"/></svg></span>
+        </a>
+        <a class="doc" href="#contact">
+          <span class="n">05</span>
+          <div><h3>Презентация участка</h3><p>Концепция, планировка и фото с коптера</p></div>
+          <span class="doc-r"><span class="pdf">PDF · демо</span>Запросить <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 8h11M9 3.5 13.5 8 9 12.5" stroke="currentColor" stroke-width="1.5"/></svg></span>
+        </a>
+      </div>
+      <p class="docs-foot reveal">В рабочей версии кнопки «Запросить» открывают форму или скачивают реальные файлы заказчика.</p>
+    </div>
+  </section>
+
+  <!-- 9-10. Контакты и форма заявки -->
+  <section class="section contact dark" id="contact" aria-labelledby="contactTitle">
+    <div class="container contact-grid">
+      <div class="reveal">
+        <span class="eyebrow light">Контакты</span>
+        <h2 class="h2" id="contactTitle">Запросите презентацию участка</h2>
+        <p class="lead">Оставьте контакты – отправим PDF-презентацию, схему участка и пакет документов. Свяжемся в течение рабочего дня.</p>
+        <div class="contact-list">
+          <div class="contact-item">
+            <span>Телефон</span>
+            <a href="tel:+79000000000">+7 900 000-00-00</a>
+            <small>Демо-номер · звонки и сообщения не принимаются</small>
+          </div>
+          <div class="contact-item">
+            <span>Почта</span>
+            <a href="mailto:demo@bely-bor.example">demo@bely-bor.example</a>
+            <small>Демо-адрес · письма не отправляются</small>
+          </div>
+          <div class="contact-item">
+            <span>Мессенджеры</span>
+            <strong>Telegram и WhatsApp по номеру</strong>
+            <small>В рабочей версии – прямая ссылка на мессенджер заказчика</small>
+          </div>
+          <div class="contact-item">
+            <span>География</span>
+            <strong>Москва и Московская область</strong>
+            <small>Показ участка – по предварительной договорённости</small>
+          </div>
+        </div>
+      </div>
+      <div class="form-card reveal d1" id="formCard">
+        <h3>Запросить презентацию</h3>
+        <p class="form-sub">PDF-презентация, схема участка и состав документов</p>
+        <form id="leadForm" novalidate>
+          <div class="form-row">
+            <div class="field">
+              <label for="fName">Имя *</label>
+              <input id="fName" name="name" type="text" placeholder="Как к вам обращаться" autocomplete="name" required>
+            </div>
+            <div class="field">
+              <label for="fPhone">Телефон *</label>
+              <input id="fPhone" name="phone" type="tel" placeholder="+7 900 000-00-00" autocomplete="tel" required>
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="field">
+              <label for="fEmail">Email</label>
+              <input id="fEmail" name="email" type="email" placeholder="name@mail.ru" autocomplete="email">
+            </div>
+            <div class="field">
+              <label for="fGoal">Что планируете</label>
+              <select id="fGoal" name="goal">
+                <option>Коттеджный посёлок</option>
+                <option>Загородный клуб</option>
+                <option>Частная резиденция</option>
+                <option>Инвестиции</option>
+              </select>
+            </div>
+          </div>
+          <label class="check" for="fConsent">
+            <input id="fConsent" name="consent" type="checkbox" required>
+            <span>Согласен с политикой обработки персональных данных (демо) и получением презентации на почту или в мессенджер</span>
+          </label>
+          <button class="btn btn-dark" type="submit">Запросить презентацию <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 8h11M9 3.5 13.5 8 9 12.5" stroke="currentColor" stroke-width="1.5"/></svg></button>
+          <p class="form-demo-note">Демо-форма: данные никуда не отправляются. В рабочей версии заявка уходит в Telegram и на почту.</p>
+        </form>
+        <div class="form-success" role="status" aria-live="polite">
+          <div class="ok-ico"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 12.5l5.2 5.2L20 6.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+          <h4>Заявка принята – спасибо!</h4>
+          <p>Это демо-режим, данные никуда не ушли. В рабочей версии заявка появится в Telegram и на почте, а вы получите PDF-презентацию и схему участка.</p>
+          <button class="btn btn-outline-dark" type="button" id="resetForm">Отправить ещё одну заявку</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-top">
+      <a class="brand" href="#top" aria-label="Белый Бор – наверх">
+        <svg viewBox="0 0 28 36" fill="none" aria-hidden="true"><path d="M14 2.5 L23 14 H18.5 L25 23.5 H16.5 V33.5 H11.5 V23.5 H3 L9.5 14 H5 Z" stroke="#d8c3a0" stroke-width="1.5" stroke-linejoin="round"/></svg>
+        <span><span class="brand-name">Белый Бор</span><span class="brand-sub">Земельный участок · 42 га</span></span>
+      </a>
+      <ul class="footer-nav">
+        <li><a href="#about">Локация</a></li>
+        <li><a href="#plot">Участок</a></li>
+        <li><a href="#utilities">Коммуникации</a></li>
+        <li><a href="#potential">Освоение</a></li>
+        <li><a href="#terms">Условия</a></li>
+        <li><a href="#docs">Документы</a></li>
+        <li><a href="#contact">Контакты</a></li>
+      </ul>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 «Белый Бор». Демо-сайт для портфолио: объект вымышленный, цифры и документы условные.</span>
+      <a href="#top">Наверх ↑</a>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var header = document.getElementById('header');
+  var burger = document.getElementById('burger');
+  var navList = document.getElementById('navList');
+
+  function onScroll(){
+    if (window.scrollY > 40) header.classList.add('scrolled');
+    else header.classList.remove('scrolled');
+  }
+  onScroll();
+  window.addEventListener('scroll', onScroll, {passive:true});
+
+  function closeNav(){
+    header.classList.remove('nav-open');
+    burger.setAttribute('aria-expanded','false');
+    burger.setAttribute('aria-label','Открыть меню');
+  }
+  burger.addEventListener('click', function(){
+    var open = header.classList.toggle('nav-open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    burger.setAttribute('aria-label', open ? 'Закрыть меню' : 'Открыть меню');
+  });
+  navList.addEventListener('click', function(e){
+    if (e.target.closest('a')) closeNav();
+  });
+  document.addEventListener('keydown', function(e){
+    if (e.key === 'Escape') closeNav();
+  });
+
+  // reveal on scroll
+  var items = document.querySelectorAll('.reveal');
+  if ('IntersectionObserver' in window && !window.matchMedia('(prefers-reduced-motion: reduce)').matches){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(entry){
+        if (entry.isIntersecting){
+          entry.target.classList.add('in');
+          io.unobserve(entry.target);
+        }
+      });
+    }, {threshold:0.12, rootMargin:'0px 0px -40px 0px'});
+    items.forEach(function(el){ io.observe(el); });
+  } else {
+    items.forEach(function(el){ el.classList.add('in'); });
+  }
+
+  // centre the scrollable map on small screens
+  var mapCard = document.getElementById('mapCard');
+  function centerMap(){
+    if (!mapCard) return;
+    if (window.innerWidth <= 640) mapCard.scrollLeft = (mapCard.scrollWidth - mapCard.clientWidth) / 2;
+  }
+  centerMap();
+  window.addEventListener('resize', centerMap);
+
+  // demo form
+  var form = document.getElementById('leadForm');
+  var card = document.getElementById('formCard');
+  var reset = document.getElementById('resetForm');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var name = document.getElementById('fName');
+    var phone = document.getElementById('fPhone');
+    var email = document.getElementById('fEmail');
+    var consent = document.getElementById('fConsent');
+    if (!name.value.trim()){ name.focus(); return; }
+    if (phone.value.replace(/\D/g,'').length < 10){ phone.focus(); return; }
+    if (email.value.trim() && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email.value.trim())){ email.focus(); return; }
+    if (!consent.checked){ consent.focus(); return; }
+    card.classList.add('sent');
+    card.scrollIntoView({behavior:'smooth', block:'center'});
+  });
+  reset.addEventListener('click', function(){
+    form.reset();
+    card.classList.remove('sent');
+    document.getElementById('fName').focus();
+  });
+
+  // focus name field when arriving at form via CTA
+  document.querySelectorAll('a[href="#contact"]').forEach(function(link){
+    link.addEventListener('click', function(){
+      if (card.classList.contains('sent')) return;
+      setTimeout(function(){
+        var name = document.getElementById('fName');
+        if (name && window.matchMedia('(min-width: 961px)').matches) name.focus({preventScroll:true});
+      }, 700);
+    });
+  });
+})();
+</script>
+</body>
+</html>
